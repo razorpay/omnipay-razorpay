@@ -1,0 +1,6 @@
+# This file allows Github to automatically request reviews from code owners
+# when certain files are changed.
+# Ref: https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
+
+# These owners will be the default owners for everything in the repo.
+*    @razorpay/checkout-backend-leads
